@@ -3,6 +3,7 @@
 - **Series:** Your Next Move (Arc A — Before You're Under Contract), Step 4 of 9
 - **Type:** Talking Head (Series — confessional/narrative style, no branding line, no CTA)
 - **Status:** Scripted
+- **Trimmed:** 2026-11-23 to fit the 90-second Facebook cap
 - **Revised:** 2026-11-15 (smoothed into Jordan's on-camera style: flowing sentences, connectors; Step 3 underwriter claim softened; Step 6 adds the Georgia due diligence line)
 - **Date approved:** 2026-08-01
 - **CTA:** None (series steps 1–8 are CTA-free by design; a soft CTA lands on Step 9, the series finale)
@@ -13,41 +14,33 @@
 
 ## Script
 
-So by now you've got a loan officer, a real budget, and paperwork that actually holds up.
+So you've got a loan officer, a budget, and solid paperwork.
 
-And step four is all about the person walking the rest of this with you.
+Step four is the person walking the rest of this with you.
 
-Because your agent and I are supposed to be on the same team, working toward the exact same thing, which is getting you to the closing table.
-
-And not every agent got that memo.
+Because your agent and I are supposed to be on the same team, getting you to the closing table. And not every agent got that memo.
 
 This is step four of nine in Your Next Move.
 
 VISUAL: Your Next Move board graphic, Step 4 (Realtor) highlighted — your-next-move-step4.png
 
-So I had a client who was relocating for a new job, and her company gave her a really nice relocation package.
+So I had a client relocating for a new job. Her company's relocation package came with a catch: she had to use their agent, already picked out for her.
 
-But there was a catch. To actually get the benefit, she had to use their agent. A specific one, already picked out for her.
+She still came to me for the loan, and once that agent found out, things got really quiet.
 
-She still came to me for the loan, and I'm so grateful for that. But the second that agent found out she didn't go with their preferred lender too, things got really quiet.
+We needed one document from that agent. Just one. It was the last thing standing between her and clear to close.
 
-We needed one document from that agent. Just one. It was the very last thing standing between her and clear to close.
+My team and I asked more than once. Days went by.
 
-I asked. My team asked. More than once.
+So I finally told my client, "Call your agent, because without this, we don't close."
 
-And nothing. Days went by, and then more days.
+She called, we got it, and we closed.
 
-Until I finally had to go to my client directly and say, "I need you to call your agent and tell her how important this is, because without it, we don't close."
+And it got close, because the person who was supposed to be fighting for her just wasn't.
 
-So she made the call, we got the document, and we closed.
+So that's step four. Your realtor isn't just the person who unlocks doors. They're supposed to be on your team all the way to the table. And if they're not, that's a red flag.
 
-But I still think about how close that got. And it wasn't because the numbers were hard, or because underwriting was slow. It was because the person who was supposed to be fighting for her just wasn't.
-
-So that's step four. Your realtor isn't just the person who unlocks doors and writes the offer. They're supposed to be on your team, every step of the way, all the way to the table.
-
-And if they're not, that's not a small thing. That's a red flag.
-
-And step five is next, which is why so many buyers start house hunting in exactly the wrong order.
+And step five is next, which is why so many buyers start house hunting in the wrong order.
 
 ---
 

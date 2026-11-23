@@ -3,6 +3,7 @@
 - **Series:** Your Next Move (Arc A — Before You're Under Contract), Step 9 of 9
 - **Type:** Talking Head (Series) (confessional/narrative style, no branding line)
 - **Status:** Scripted
+- **Trimmed:** 2026-11-23 to fit the 90-second Facebook cap
 - **Date approved:** 2026-11-15
 - **CTA:** Link in bio (series finale soft CTA)
 - **Image asset:** your-next-move-step9.png (board graphic, Step 9 "Under Contract!" highlighted)
@@ -32,7 +33,7 @@ VISUAL: Checklist overlay: EARNEST MONEY (verify by phone) / INSPECTION / CONTRA
 
 And fourth, the big one. Don't change anything. Don't open a new credit card, don't finance furniture, don't switch jobs, and don't move big chunks of money around without asking me first.
 
-Because being under contract isn't the finish line. It's the start of the part where everything you've already done has to hold up.
+Because under contract isn't the finish line. It's where everything you've done has to hold up.
 
 So that's all nine steps, everything nobody tells you before you're under contract.
 

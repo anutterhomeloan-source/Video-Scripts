@@ -3,6 +3,7 @@
 - **Series:** Your Next Move (Arc A — Before You're Under Contract), Step 5 of 9
 - **Type:** Talking Head (Series — confessional/narrative style, no branding line, no CTA)
 - **Status:** Scripted
+- **Trimmed:** 2026-11-23 to fit the 90-second Facebook cap
 - **Revised:** 2026-11-15 (smoothed into Jordan's on-camera style: flowing sentences, connectors; Step 3 underwriter claim softened; Step 6 adds the Georgia due diligence line)
 - **Date approved:** 2026-08-01
 - **CTA:** None (series steps 1–8 are CTA-free by design; a soft CTA lands on Step 9, the series finale)
@@ -13,11 +14,9 @@
 
 ## Script
 
-So loan officer, budget, paperwork, and a realtor who's actually on your side. That's four steps before you've toured a single house.
+So loan officer, budget, paperwork, and a realtor who's on your side. That's four steps before you've toured a single house.
 
-And here's why that order matters.
-
-Because an accepted offer isn't a done deal. It's just the moment you find out if the numbers actually work.
+And here's why that order matters. An accepted offer isn't a done deal. It's just the moment you find out if the numbers actually work.
 
 This is step five of nine in Your Next Move.
 
@@ -25,23 +24,19 @@ VISUAL: Your Next Move board graphic, Step 5 (House Hunting) highlighted — you
 
 And I get this call more than you'd think.
 
-Somebody finds a house, falls in love with it, their agent writes up an offer, and the sellers say yes.
+Somebody falls in love with a house, writes an offer, the sellers say yes, and only then do they call me to get pre-approved.
 
-And only then, after the offer's been accepted, do they call me to actually get pre-approved.
+And sometimes the payment comes back higher than they wanted, or they don't qualify for that price at all.
 
-And sometimes the payment comes back higher than they wanted. Sometimes they don't qualify for that price at all.
+And now I'm the person who has to tell them, after they've already celebrated and told their family, that the house might not be theirs.
 
-And now I'm not just running numbers. I'm the person who has to tell someone, after they've already celebrated and already told their family, that the house they thought was theirs might not be.
-
-And that conversation is so much harder after an offer's been accepted than it is before you ever walk through the door.
+That conversation is so much harder after an offer than before you ever walk through the door.
 
 That's why house hunting isn't step one. It's step five, on purpose.
 
-By the time you're touring houses, you should already know your loan officer, your real budget, and your actual pre-approval number, so when you find the one, you can move on it right away instead of hoping the numbers work out after the fact.
+So go look at houses, and fall in love with one. Just do it with your numbers already figured out, not the other way around.
 
-So here's step five. Go look at houses, and fall in love with one. Just do it with your numbers already figured out, not the other way around.
-
-And step six is next, which is the moment the seller says yes, and what you might be giving away in the fine print without even realizing it.
+And step six is next, which is the moment the seller says yes, and what you might be giving away in the fine print.
 
 ---
 

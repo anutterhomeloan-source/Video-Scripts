@@ -2,6 +2,7 @@
 
 - **Type:** Reenactment
 - **Status:** Scripted
+- **Trimmed:** 2026-11-23 to fit the 90-second Facebook cap
 - **Date approved:** 2026-11-15
 - **CTA:** None
 - **Image asset:** None (generated cards on hold; use text call-outs / article screenshots)
@@ -9,7 +10,7 @@
 - **Post:** Part 1 Mon 11/23, Part 2 Tue 11/24
 - **Source:** a real file at Jordan's company (hard file; the buyer's walkthrough an hour before closing found the house flooded, and it never closed). Fictionalized.
 
-*Characters (Jordan plays both): Jordan; Ashley (buyer, placeholder name). New mechanic: property-condition discovery at the final walkthrough (different from #92 Storm Hold, a storm-wide re-inspection hold). Word counts: Part 1 = 188, Part 2 = 223.*
+*Characters (Jordan plays both): Jordan; Ashley (buyer, placeholder name). New mechanic: property-condition discovery at the final walkthrough (different from #92 Storm Hold, a storm-wide re-inspection hold). Word counts: Part 1 = 188, Part 2 = 210.*
 
 ---
 
@@ -47,15 +48,15 @@
 **ASHLEY:** No! I've been waiting for this for months. Can we just close and fix it after?  
 **JORDAN:** I know that's what you want to hear. But we can't close today.  
 **ASHLEY:** Why not? I still want the house.  
-**JORDAN:** Because the house is what's backing your loan. It has to be in the same condition it was in when it appraised. And right now, it's not.  
+**JORDAN:** Because the house is what's backing your loan. It has to be in the condition it appraised in. And right now, it's not.  
 **ASHLEY:** So whose problem is this?  
 **JORDAN:** Until you close, the house is still the seller's. So the damage is on them and their insurance, not you.  
-**ASHLEY:** Okay. That's actually a relief.  
-**JORDAN:** And honestly? This is exactly why the walkthrough exists. If you had skipped it, you would have signed for a flooded floor and a dripping ceiling.  
+**ASHLEY:** Okay. That's a relief.  
+**JORDAN:** And honestly? This is exactly why the walkthrough exists. If you'd skipped it, you would've signed for a flooded floor.  
 **ASHLEY:** And it would have been my problem.  
 **JORDAN:** It would have been your problem.  
 **ASHLEY:** So what happens now?  
-**JORDAN:** So your agent is going to talk to the seller about your options under your contract. Maybe they repair it and we push closing. Or maybe you decide to walk away. Either way, we'll figure out the loan side together.  
+**JORDAN:** So your agent is going to talk to the seller about your options under your contract. Maybe they repair it and we push closing, or maybe you walk away. Either way, we'll figure out the loan side together.  
 **ASHLEY:** I just really wanted to sleep there tonight.  
 **JORDAN:** I know. But I'd rather you be upset today than stuck with a flooded house for thirty years.  
 

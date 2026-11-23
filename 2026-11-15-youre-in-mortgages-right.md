@@ -2,13 +2,14 @@
 
 - **Type:** Reenactment
 - **Status:** Scripted
+- **Trimmed:** 2026-11-23 to fit the 90-second Facebook cap
 - **Date approved:** 2026-11-15
 - **CTA:** None
 - **Image asset:** None
 - **Need:** Connection + Certainty + Variety (Jordan's own family)
 - **Post:** Part 1 Thanksgiving Day (Thu 11/26), Part 2 Fri 11/27
 
-*Characters (Jordan plays all three): Jordan; Aunt Debbie (Part 1); cousin Tyler (Part 2). Names are placeholders. New mechanic: Jordan's own family Thanksgiving, with family rate myths, then a relative under contract with no pre-approval. Post Thanksgiving Day (Part 1) and Friday (Part 2). Word counts: Part 1 = 226, Part 2 = 222.*
+*Characters (Jordan plays all three): Jordan; Aunt Debbie (Part 1); cousin Tyler (Part 2). Names are placeholders. New mechanic: Jordan's own family Thanksgiving, with family rate myths, then a relative under contract with no pre-approval. Post Thanksgiving Day (Part 1) and Friday (Part 2). Word counts: Part 1 = 208, Part 2 = 209.*
 
 ---
 
@@ -20,7 +21,7 @@
 **DEBBIE:** Okay, good. Because I have some thoughts.  
 **JORDAN:** Oh. Okay. Can I at least get some turkey first?  
 **DEBBIE:** Rates are seven percent. Seven! That's crazy.  
-**JORDAN:** I mean, they're a little over seven right now, yeah.  
+**JORDAN:** A little over seven, yeah.  
 **DEBBIE:** You know what my rate was in 1981?  
 **JORDAN:** I'm gonna guess… high?  
 **DEBBIE:** Eighteen percent. Eighteen. And we were thrilled to get it.  
@@ -28,9 +29,9 @@
 **DEBBIE:** Don't get smart with me at the table.  
 **JORDAN:** Yes, ma'am.  
 **DEBBIE:** Anyway. Your cousin Tyler should just wait until rates go back to three.  
-**JORDAN:** Okay, so here's the thing. Three percent was kind of a once-in-a-lifetime thing. If he waits for three, he might be renting until he's sixty.  
+**JORDAN:** So here's the thing. Three percent was a once-in-a-lifetime thing. If he waits for three, he might be renting until he's sixty.  
 **DEBBIE:** Well, then he should do a fifteen-year. That's what we did. Never do a thirty.  
-**JORDAN:** A fifteen-year is great if the payment fits. But for a lot of people, the thirty gives them room to breathe. And you can always pay extra on it.  
+**JORDAN:** A fifteen-year is great if the payment fits. But the thirty gives a lot of people room to breathe.  
 **DEBBIE:** Hm. Well. Good. Because I told Tyler you'd do his loan.  
 **JORDAN:** Oh, I'd love to help him! Tell him to call me next week.  
 **DEBBIE:** Next week? He's under contract.  
@@ -53,11 +54,11 @@
 **TYLER:** Is that gonna be a problem?  
 **JORDAN:** Not if we move fast. When did you sign?  
 **TYLER:** Tuesday.  
-**JORDAN:** Okay. So you should still be inside your due diligence period. That's the window where you can still back out and keep your earnest money.  
+**JORDAN:** Okay. So you should still be in your due diligence period. That's the window where you can back out and keep your earnest money.  
 **TYLER:** Wait. I could lose my earnest money?  
-**JORDAN:** If we wait too long and something comes up on the loan side, yes, you could. Which is why we're not waiting.  
+**JORDAN:** If something comes up on the loan side too late, yes, you could. So we're not waiting.  
 **TYLER:** Okay. What do you need?  
-**JORDAN:** So I'm going to get your application started tonight. Your last two pay stubs, your W-2s, and your last two bank statements.  
+**JORDAN:** So let's start your application tonight. Pay stubs, W-2s, and your last two bank statements.  
 **TYLER:** Tonight? It's Thanksgiving.  
 **JORDAN:** I know. And I'd rather do this tonight than call you in two weeks with bad news.  
 **TYLER:** Okay. Thank you. Seriously.  

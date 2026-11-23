@@ -2,6 +2,7 @@
 
 - **Type:** Talking Head (PSA)
 - **Status:** Scripted
+- **Trimmed:** 2026-11-23 to fit the 90-second Facebook cap
 - **Date approved:** 2026-11-15
 - **CTA:** Save this
 - **Image asset:** None (generated cards on hold; use text call-outs / article screenshots)
@@ -42,20 +43,20 @@ First, run every faucet and flush every toilet, and look under the sinks while t
 
 Second, look up at the ceilings for stains or drips.
 
-Third, turn on the heat and the air, and test any appliances that are staying.
+Third, run the heat and the air, and test the appliances.
 
 And fourth, make sure anything the seller agreed to fix actually got fixed, and ask for the receipts.
 
 > VISUAL: Checklist overlay filling in as each item is said: FAUCETS + UNDER SINKS / CEILINGS / HVAC + APPLIANCES / REPAIRS + RECEIPTS
 
-And try to schedule it as close to closing as you can, like that same day or the day before.
+And schedule it as close to closing as you can.
 
 
 ## Stance + End Result + CTA
 
 So here's my take. If your schedule is too tight for a walkthrough, your schedule is too tight.
 
-Because that buyer was upset that day. But they would've been a lot more upset owning a flooded house. So save this for your closing day.
+That buyer was upset that day, but they'd have been a lot more upset owning a flooded house. So save this for your closing day.
 
 
 ---

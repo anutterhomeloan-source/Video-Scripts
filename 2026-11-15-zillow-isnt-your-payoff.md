@@ -2,6 +2,7 @@
 
 - **Type:** Talking Head (PSA)
 - **Status:** Scripted
+- **Trimmed:** 2026-11-23 to fit the 90-second Facebook cap
 - **Date approved:** 2026-11-15
 - **CTA:** Save this
 - **Image asset:** None (generated cards on hold; use text call-outs / article screenshots)
@@ -17,49 +18,49 @@
 
 So a seller at my company just found out, a couple of weeks before closing, that they owed twenty-five thousand dollars more on their house than they thought.
 
-And now that closing is getting pushed, because they have to come up with that money before they can sell.
+And now that closing is getting pushed.
 
 And if you don't know who I am, my name is Jordan Nutter and I help make mortgages make sense.
 
 
 ## Problem
 
-So here's why this happens. Most people figure out what they owe from their last statement, or they look at Zillow, subtract their loan balance, and call that their equity.
+So here's why. Most people look at Zillow, subtract their loan balance, and call that their equity.
 
 
 ## Empathy
 
-And honestly, that's what almost everybody does. Nobody ever tells you that your payoff is a different number.
+And honestly, almost everybody does that. Nobody tells you your payoff is a different number.
 
 
 ## Answer
 
-Your payoff is the exact amount it takes to close out your loan on a specific day, and it can be higher than you think for a few reasons.
+Your payoff is what it takes to close out your loan, and it can be higher for a few reasons.
 
-First, interest. Mortgage interest is generally paid behind, so there's usually some built up that isn't showing in your balance yet.
+First, interest. It's paid behind, so some is built up that isn't in your balance yet.
 
-Second, something you forgot about, like a home equity line you opened years ago, or a second mortgage.
+Second, something you forgot about, like an old home equity line or a second mortgage.
 
-Third, if you ever paused payments, like a forbearance during COVID, some of those missed payments may have been set aside to be paid back when you sell or refinance.
+Third, if you ever paused payments, like a COVID forbearance, some of those payments may be due when you sell.
 
-And fourth, liens. Things like unpaid taxes or a judgment can attach to the house, and those have to be paid off at closing too.
+And fourth, liens, like unpaid taxes or a judgment. Those get paid at closing too.
 
 > VISUAL: Text call-outs, one per point: "INTEREST" · "FORGOT A HELOC?" · "FORBEARANCE" · "LIENS"
 
 
 ## Change
 
-So here's what I'd do. Before you list your house, call your servicer and ask for a payoff statement. They have to give you one, usually within about a week, and it's the real number.
+So before you list, call your servicer and ask for a payoff statement. They have to give you one, usually within about a week.
 
 
 ## Stance
 
-So here's my take. Nobody should put their house on the market without seeing their payoff in writing.
+So here's my take. Nobody should list a house without seeing their payoff in writing.
 
 
 ## End Result + CTA
 
-Because finding out about twenty-five thousand dollars before you sign a listing agreement is a whole lot better than finding out a month before closing. So save this, in case you're thinking about selling next year.
+Find out now, not a month before closing. So save this if you're thinking about selling next year.
 
 > VISUAL: Optional b-roll: holding a "Payoff Statement" printout
 
