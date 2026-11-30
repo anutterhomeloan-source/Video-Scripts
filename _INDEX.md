@@ -9,6 +9,7 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 123 | Jordan, You're in Mortgages, Right? — Christmas Edition | Reenactment | Scripted | 2026-11-30 | None | [open](2026-11-30-youre-in-mortgages-christmas.md) |
 | 122 | Your Next Move — Step 9: Under Contract! | Talking Head (Series) | Scripted | 2026-11-15 | Link in bio (series finale soft CTA) | [open](2026-11-15-your-next-move-step9-under-contract.md) |
 | 121 | Your Next Move — Step 8: Negotiate | Talking Head (Series) | Scripted | 2026-11-15 | None | [open](2026-11-15-your-next-move-step8-negotiate.md) |
 | 120 | Your Next Move — Step 7: The Ceiling | Talking Head (Series) | Scripted | 2026-11-15 | None | [open](2026-11-15-your-next-move-step7-the-ceiling.md) |
