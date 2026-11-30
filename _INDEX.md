@@ -9,6 +9,12 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 129 | Don't Do These 3 Things in December If You're Buying in 2027 | Talking Head (PSA) | Scripted | 2026-11-30 | Comment "not me" + link in bio | [open](2026-11-30-december-moves-buying-2027.md) |
+| 128 | The Walkthrough, Part 3: Ashley Closes | Reenactment | Scripted | 2026-11-30 | None | [open](2026-11-30-the-walkthrough-part-3.md) |
+| 127 | The Net Sheet | Reenactment | Scripted | 2026-11-30 | None | [open](2026-11-30-the-net-sheet.md) |
+| 126 | Zillow Isn't Your Check, Either | Talking Head (PSA) | Scripted | 2026-11-30 | Save this | [open](2026-11-30-zillow-isnt-your-check.md) |
+| 125 | Closing in December? Read This First | Talking Head (PSA) | Scripted | 2026-11-30 | Save this | [open](2026-11-30-closing-in-december.md) |
+| 124 | The Wire | Reenactment | Scripted | 2026-11-30 | None | [open](2026-11-30-the-wire.md) |
 | 123 | Jordan, You're in Mortgages, Right? — Christmas Edition | Reenactment | Scripted | 2026-11-30 | None | [open](2026-11-30-youre-in-mortgages-christmas.md) |
 | 122 | Your Next Move — Step 9: Under Contract! | Talking Head (Series) | Scripted | 2026-11-15 | Link in bio (series finale soft CTA) | [open](2026-11-15-your-next-move-step9-under-contract.md) |
 | 121 | Your Next Move — Step 8: Negotiate | Talking Head (Series) | Scripted | 2026-11-15 | None | [open](2026-11-15-your-next-move-step8-negotiate.md) |
