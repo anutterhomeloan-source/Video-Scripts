@@ -123,7 +123,8 @@ When running "run scripts," build ideas through this chain rather than freewheel
 Use in every script unless Jordan says otherwise. Shape every script around:
 
 - **P — Problem:** Name the specific problem/misconception the viewer faces. Keep it concrete and mortgage-real (payment shock, "Zillow says…", fear of PMI, credit confusion).
-- **E — Empathy:** Validate and normalize. Quick line like: "You're not dumb for thinking this—most people were never taught this."
+- **E — Empathy:** Validate and normalize. Write it the way Jordan actually talks: describe what she hears from clients or name the viewer's situation plainly. Good: "And I hear this all the time. You finally have the year you've been working toward, and you're told it doesn't count yet." / "I mean, let's be honest, that's a hard thing to hear." / "And I get it. ___ makes this feel harder than it should."
+  - **Never** use reassurance lines like "You're not doing anything wrong, you're ___" or "You're not dumb for thinking this." Jordan doesn't talk that way (her feedback, 2026-12-06).
 - **A — Answer:** Deliver the solution. Rule of thumb, explanation, 1–3 key details. Benefits-first → jargon second.
 - **C — Change:** Show what to do differently. Clear action steps. Mini-example (numbers, scenario, before/after) if relevant.
 - **E — End Result:** Paint the outcome. Confidence, smoother closing, stronger offer, fewer surprises.
