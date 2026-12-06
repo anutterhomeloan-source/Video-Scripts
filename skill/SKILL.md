@@ -52,7 +52,7 @@ When Jordan picks an idea number, ask 5–10 clarifying questions (including CTA
 - **Must include an intro/credibility line** — defaults to the branding line: "If you don't know who I am, my name is Jordan Nutter and I help mortgages make sense."
   - Intro can be slightly rephrased but must hit: name + what she does + the exact tagline "mortgages make sense"
   - **Swap-in option:** when a topic-relevant credibility line genuinely fits — a specific stat, background, or expertise that ties directly to *this* video's angle, not just "who Jordan is" in general — use that instead of the generic tagline (e.g. "I've closed dozens of self-employed loans this year, so I know exactly where the pitfalls are" on a self-employed script). Same job — who she is, why to trust her — but it doubles as content instead of feeling pasted in. Don't force it; default to the standard branding line when nothing topic-specific fits.
-- **Must end with IMAGE OPTION block** (see Visuals section)
+- **Must end with CAPTIONS** (see Captions section). No IMAGE OPTION block (Jordan dropped it 2026-12-06).
 - **Must include a CTA**
 - **Length for Facebook:** Facebook won't accept videos over 90 seconds, and Jordan earns money there. Keep talking heads to **about 230 spoken words or fewer** (90 seconds at her pace, with room for the words she adds on camera). If a script needs more, say so and offer a trimmed Facebook cut. Report the spoken word count with every talking head script.
 
@@ -77,7 +77,7 @@ When Jordan picks an idea number, ask 5–10 clarifying questions (including CTA
 - Talking Head variant — direct to camera, but skips the slow PEACE build. Rapid, staccato, list-driven: a fast string of specific mistakes/pain points delivered back-to-back, not one story arc.
 - Built around a **lead magnet** (checklist/PDF/short guide) that Jordan designs as a 1-page graphic — the video is the trailer for it, not the full answer.
 - **Must include an intro/credibility line**, same placement rule (and swap-in option) as standard Talking Head.
-- **Must end with IMAGE OPTION block**, same as standard Talking Head.
+- **Must end with CAPTIONS**, same as standard Talking Head.
 - **Always pairs with the "Comment [keyword] → DM lead magnet" CTA** (see Call to Action Options) — that's the whole point of the format.
 - **Workflow:**
   1. **Pick the pain point** — pull from what's already proven to convert (see high-performing-videos memory / Audience Psychology needs) rather than picking cold. The "responsible-sounding move that backfires" pattern is Jordan's strongest lane for this format.
@@ -87,7 +87,7 @@ When Jordan picks an idea number, ask 5–10 clarifying questions (including CTA
 - **Pop-up cues (default for this format):** add a `POP-UP:` line after each rapid-fire beat, flagging an in-edit moment — this is what gives fast, list-driven talking-head content that produced, punchy feel instead of a flat read. Two flavors:
   - **Reaction meme/GIF** — a relatable reaction (shock, side-eye, cringe) dropped in at the punchline of a beat. Write it as a searchable description, not a specific file: `POP-UP: Reaction GIF — stunned/"wait what" reaction, on "their score drops 40 points"`.
   - **Text call-out** — a short bold word or phrase stamped on screen echoing what's just been said, for emphasis: `POP-UP: Text call-out — "FRAUD FLAG" stamped on screen, on "that's not a gift, that's a fraud flag"`.
-  - These are editing director-notes, not custom-built graphics like the IMAGE OPTION card — Jordan (or her editor) sources the actual GIF/text-stamp at edit time in CapCut/InShot. One pop-up per rapid-fire beat is the default rhythm; skip a beat if it's already visually self-evident or would over-clutter two beats in a row.
+  - These are editing director-notes, not custom-built graphics — Jordan (or her editor) sources the actual GIF/text-stamp at edit time in CapCut/InShot. One pop-up per rapid-fire beat is the default rhythm; skip a beat if it's already visually self-evident or would over-clutter two beats in a row.
   - Note the source: this is modeled on Jordan's read of creators like Jessi Jean's "yap" style content — reaction GIFs and on-word text call-outs punctuating fast list-style delivery. Not sourced from a specific verified video (Claude can't watch video content), so treat the cues as a strong starting direction and adjust based on what actually lands once posted.
 
 ### B-Roll / Carousel
@@ -335,18 +335,13 @@ Stacks well with the Misconception Flip hook — both trade a neutral "just expl
 2. **Numbers, thresholds, rate/payment examples:** simple 2-line chart or table / calculator-style overlay / handwritten example on camera
 3. **Comparing two options (before/after, A vs. B):** side-by-side list / 2-bar chart / quick checklist overlay with 2–3 bullets
 
-**Required IMAGE OPTION block at end of every Talking Head script:**
-
-```
-IMAGE OPTION (choose 1):
-- Option A: [pulled from script — number, term, headline, myth, before/after, or checklist]
-- Option B:
-- Option C:
-```
+**No IMAGE OPTION block.** Jordan no longer wants image options (2026-12-06). Don't add them unless she asks.
 
 ---
 
 ## Captions
+
+**Required on every script, and always shown in the chat message itself** (not only in a saved file), 1–3 options. Short and human, no hashtag walls. Educational posts can end with a question; personal posts don't need one.
 
 Include 1–3 caption options at the end of every script in chat:
 
@@ -433,7 +428,7 @@ This is Jordan's filming library — she films from this PC, scanning the index,
 1. **Save the script as its own file** named `YYYY-MM-DD-short-slug.md` (e.g. `2026-06-10-low-appraisal.md`). Use this structure:
    - Title (H1)
    - Metadata block: Type, Status (`Scripted`), Date approved, CTA, Image asset (if any)
-   - The full script with PEACE sections, VISUAL lines, IMAGE OPTION block, and CAPTIONS
+   - The full script with PEACE sections, VISUAL lines, and CAPTIONS
 2. **Add a row to `_INDEX.md`** at the top of the table: `# | Title | Type | Status | Date Approved | CTA | [open](filename.md)`. Increment the number.
 
 **Status values:** `Scripted` (written & approved, ready to film) → `Drafted` (filmed & edited, sitting in TikTok/IG drafts) → `Posted` (published). When Jordan says a script is drafted or posted, update its status in the file's metadata block, the `_INDEX.md` row, AND the `Scripts.html` `status` field. (Legacy `Filmed` = treat as `Drafted`.) A fourth status, **`Didn't use`**, means Jordan decided not to film it: keep the file, just mark it.
