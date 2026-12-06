@@ -9,6 +9,7 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 130 | Self-Employed? One Year of Tax Returns Might Be Enough Now | Talking Head (News) | Scripted | 2026-12-06 | Link in bio | [open](2026-12-06-self-employed-one-year-tax-returns.md) |
 | 129 | Don't Do These 3 Things in December If You're Buying in 2027 | Talking Head (PSA) | Scripted | 2026-11-30 | Comment "not me" + link in bio | [open](2026-11-30-december-moves-buying-2027.md) |
 | 128 | The Walkthrough, Part 3: Ashley Closes | Reenactment | Scripted | 2026-11-30 | None | [open](2026-11-30-the-walkthrough-part-3.md) |
 | 127 | The Net Sheet | Reenactment | Scripted | 2026-11-30 | None | [open](2026-11-30-the-net-sheet.md) |
