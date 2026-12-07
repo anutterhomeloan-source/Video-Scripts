@@ -9,6 +9,7 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 135 | The "Trump Mortgage" Isn't Here Yet (and Part of It Already Is) | Talking Head (News) | Scripted | 2026-12-07 | Discussion question | [open](2026-12-07-trump-mortgage-proposal.md) |
 | 134 | The Deposits | Reenactment | Scripted | 2026-12-07 | None | [open](2026-12-07-the-deposits.md) |
 | 133 | I Kept My Rate. My Client Gave Theirs Up. (Part 2 to #98) | Talking Head (POV) | Scripted | 2026-12-07 | Discussion question | [open](2026-12-07-kept-my-rate-client-gave-theirs-up.md) |
 | 132 | Don't Just Cut Your Price | Talking Head (News) | Scripted | 2026-12-07 | Discussion question | [open](2026-12-07-dont-just-cut-your-price.md) |
