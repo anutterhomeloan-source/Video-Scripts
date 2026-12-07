@@ -9,6 +9,10 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 134 | The Deposits | Reenactment | Scripted | 2026-12-07 | None | [open](2026-12-07-the-deposits.md) |
+| 133 | I Kept My Rate. My Client Gave Theirs Up. (Part 2 to #98) | Talking Head (POV) | Scripted | 2026-12-07 | Discussion question | [open](2026-12-07-kept-my-rate-client-gave-theirs-up.md) |
+| 132 | Don't Just Cut Your Price | Talking Head (News) | Scripted | 2026-12-07 | Discussion question | [open](2026-12-07-dont-just-cut-your-price.md) |
+| 131 | The Fed Doesn't Set Your Mortgage Rate | Talking Head (News) | Scripted | 2026-12-07 | Discussion question | [open](2026-12-07-fed-doesnt-set-your-rate.md) |
 | 130 | Self-Employed? One Year of Tax Returns Might Be Enough Now | Talking Head (News) | Scripted | 2026-12-06 | Link in bio | [open](2026-12-06-self-employed-one-year-tax-returns.md) |
 | 129 | Don't Do These 3 Things in December If You're Buying in 2027 | Talking Head (PSA) | Scripted | 2026-11-30 | Comment "not me" + link in bio | [open](2026-11-30-december-moves-buying-2027.md) |
 | 128 | The Walkthrough, Part 3: Ashley Closes | Reenactment | Scripted | 2026-11-30 | None | [open](2026-11-30-the-walkthrough-part-3.md) |
