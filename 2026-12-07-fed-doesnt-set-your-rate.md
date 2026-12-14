@@ -7,15 +7,15 @@
 - **Need:** Certainty + Variety + Significance
 - **Source:** Mortgage Professional, Dec. 3, 2026: https://www.mpamag.com/us/mortgage-industry/market-updates/mortgage-rates-hold-at-721-as-fed-decision-looms-next-week/599836
 
-*Spoken words: 226. Film Wednesday afternoon (Dec. 9) after the Fed announcement. The source headline shows a mortgage rate: crop it to the Fed line or use a text overlay, and keep any rate off screen.*
+*Updated 2026-12-14: hook rewritten after the Dec. 9 hike (rates eased Dec. 10, NerdWallet: https://www.nerdwallet.com/mortgages/news/mortgage-rates-today-thursday-december-10-2026). Film Dec. 14, post by Dec. 16. The source headline shows a mortgage rate: crop it to the Fed line or use a text overlay, and keep any rate off screen.*
 
 ---
 
-## Hook (Misconception Flip)
-On Wednesday, the Fed is expected to raise rates.
-And you'll see headlines saying mortgages just got more expensive.
-So here's the thing. Your mortgage rate already saw this coming.
-VISUAL: Screenshot of the Mortgage Professional headline, source overlay "Mortgage Professional, Dec. 3, 2026"
+## Hook (Misconception Flip, updated 2026-12-14 after the Dec. 9 Fed hike)
+On Wednesday, the Fed raised rates.
+And the next day, mortgage rates actually went down.
+So if that sounds backwards, here's the thing. Your mortgage rate already saw it coming.
+VISUAL: NerdWallet Dec. 10 headline "Mortgage Rates Today, Thursday, December 10: Noticeably Lower" (crop out any rate number), source overlay "NerdWallet, Dec. 10, 2026"
 And by the way, if you don't know who I am, my name is Jordan Nutter, and I help make mortgages make sense.
 ## Problem
 Every time the Fed meets, I get the same question.
@@ -28,6 +28,7 @@ So here's how it works.
 The Fed sets a short-term rate, basically what banks charge each other overnight.
 Mortgage rates follow the bond market, which generally moves ahead of the Fed.
 So when everyone already expects a hike, it's usually priced in before the meeting even happens.
+That's exactly what we saw this week.
 VISUAL: 2-line overlay "The Fed = overnight bank lending" / "Your mortgage = follows the bond market"
 ## Change
 So instead of waiting on the Fed, ask your lender two things.

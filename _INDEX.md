@@ -9,6 +9,14 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 143 | Carousel: The First Hour After Your Offer Is Accepted | B-Roll / Carousel | Scripted | 2026-12-14 | Save this | [open](2026-12-14-first-hour-carousel.md) |
+| 142 | FHA Limits Went Up for 2027 | Talking Head (News) | Scripted | 2026-12-14 | Link in bio | [open](2026-12-14-fha-limits-2027.md) |
+| 141 | The Furniture Store | Reenactment | Scripted | 2026-12-14 | None | [open](2026-12-14-the-furniture-store.md) |
+| 140 | The First Hour | Reenactment | Scripted | 2026-12-14 | None | [open](2026-12-14-the-first-hour.md) |
+| 139 | What I'd Do First: 2027 Is Your Year | Talking Head (POV) | Scripted | 2026-12-14 | Schedule a call (preferred line) | [open](2026-12-14-what-id-do-first-2027-your-year.md) |
+| 138 | What I'd Do First: You Want to Wait for Rates to Drop | Talking Head (POV) | Scripted | 2026-12-14 | Discussion question | [open](2026-12-14-what-id-do-first-wait-for-rates.md) |
+| 137 | What I'd Do First: You Found the House Before You Sold Yours | Talking Head (POV) | Scripted | 2026-12-14 | Link in bio | [open](2026-12-14-what-id-do-first-found-house-before-sold.md) |
+| 136 | What I'd Do First: Another Lender Told You No | Talking Head (POV) | Scripted | 2026-12-14 | Link in bio | [open](2026-12-14-what-id-do-first-lender-said-no.md) |
 | 135 | The "Trump Mortgage" Isn't Here Yet (and Part of It Already Is) | Talking Head (News) | Scripted | 2026-12-07 | Discussion question | [open](2026-12-07-trump-mortgage-proposal.md) |
 | 134 | The Deposits | Reenactment | Scripted | 2026-12-07 | None | [open](2026-12-07-the-deposits.md) |
 | 133 | I Kept My Rate. My Client Gave Theirs Up. (Part 2 to #98) | Talking Head (POV) | Scripted | 2026-12-07 | Discussion question | [open](2026-12-07-kept-my-rate-client-gave-theirs-up.md) |
