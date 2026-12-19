@@ -9,6 +9,10 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 148 | I'd Buy in 2027 If… | Talking Head (voice memo) | Scripted | 2026-12-19 | Discussion question | [open](2026-12-19-id-buy-in-2027-if.md) |
+| 147 | It's Not Just the Rates | Talking Head (voice memo) | Scripted | 2026-12-19 | Link in bio | [open](2026-12-19-not-just-the-rates.md) |
+| 146 | Before You Close With a Temporary Buydown | Talking Head (voice memo) | Scripted | 2026-12-19 | Save this | [open](2026-12-19-temporary-buydown-before-you-close.md) |
+| 145 | The Best Time to Buy in 2027 | Talking Head (voice memo) | Scripted | 2026-12-19 | Link in bio | [open](2026-12-19-best-time-to-buy-2027.md) |
 | 144 | Your #1 Lender Might Not Be Closing Loans Anymore | Talking Head (Realtor-facing) | Scripted | 2026-12-19 | DM me (agents) | [open](2026-12-19-realtors-lender-stopped-producing.md) |
 | 143 | Carousel: The First Hour After Your Offer Is Accepted | B-Roll / Carousel | Scripted | 2026-12-14 | Save this | [open](2026-12-14-first-hour-carousel.md) |
 | 142 | FHA Limits Went Up for 2027 | Talking Head (News) | Scripted | 2026-12-14 | Link in bio | [open](2026-12-14-fha-limits-2027.md) |
