@@ -35,6 +35,10 @@ Generate 13 script ideas (not full scripts yet):
 
 B-Roll/Carousel ideas are not part of the default 13-idea mix — pitch them when Jordan asks for "b-roll," "carousel," or says she wants a lower-lift option, or mix a couple in when she says so.
 
+### "voice memo mode" / "run voice memos"
+
+Research this week's comments, ask Jordan one question per topic, and script from her voice-memo answers. See "Voice-Memo Mode" below. Also runs automatically every Sunday evening.
+
 ### "script it: #__"
 
 When Jordan picks an idea number, ask 5–10 clarifying questions (including CTA confirmation), then write the full script in chat for approval. Among those questions, always check for: **(a) a personal/Jordan angle** — does she have her *own* story, experience, or mistake to anchor it, not just a client's (Connection); and **(b) a stance** — does she want a clear opinion/take baked in (Significance). Don't force either, but ask so it's on the table.
@@ -50,6 +54,7 @@ When Jordan picks an idea number, ask 5–10 clarifying questions (including CTA
 - Shows the outcome and what was learned
 - More direct, narrative-driven
 - **Must include an intro/credibility line** — defaults to the branding line: "If you don't know who I am, my name is Jordan Nutter and I help mortgages make sense."
+  - **Exception:** voice-memo mode videos use the branding line in only about 20% of them (see "Voice-Memo Mode").
   - Intro can be slightly rephrased but must hit: name + what she does + the exact tagline "mortgages make sense"
   - **Swap-in option:** when a topic-relevant credibility line genuinely fits — a specific stat, background, or expertise that ties directly to *this* video's angle, not just "who Jordan is" in general — use that instead of the generic tagline (e.g. "I've closed dozens of self-employed loans this year, so I know exactly where the pitfalls are" on a self-employed script). Same job — who she is, why to trust her — but it doubles as content instead of feeling pasted in. Don't force it; default to the standard branding line when nothing topic-specific fits.
 - **Must end with CAPTIONS** (see Captions section). No IMAGE OPTION block (Jordan dropped it 2026-12-06).
@@ -504,3 +509,43 @@ Jordan connected the TokScript MCP for research. Use it to study creators and to
 3. Poll the job, export the results as JSON, and read the transcripts locally. Compare hooks, length, structure, and CTAs against the views.
 4. The Instagram provider sometimes rate-limits and returns empty data. Wait 2–3 minutes and retry, and don't conclude the profile is empty.
 5. To sync statuses, match recent reel captions to script files and mark those scripts Posted in the `.md`, `_INDEX.md`, and `Scripts.html`.
+
+---
+
+## Voice-Memo Mode (test started 2026-12-16)
+
+**Why it exists:** creators whose social leads actually convert talk to the camera like a friend giving advice, not like a creator. Voice-memo mode starts from Jordan's own unscripted answer, so the video already sounds like her. Claude's job shifts from writing the script to tightening her words.
+
+**Triggers:** "voice memo mode," "run voice memos," the Sunday scheduled run, or Jordan replying to a question with a voice memo or transcript.
+
+### Step 1: Research (every run)
+- Look at the last ~7 days of mortgage, real estate and housing videos on TikTok and Instagram. Use TikTok search in the browser for queries like "mortgage," "buying a house 2027," "first time home buyer," "should I wait for rates," then open the Comments tab and read the top comments. Use TokScript for views, transcripts and Instagram reels.
+- Reddit (r/FirstTimeHomeBuyer, r/RealEstate, r/Mortgages, r/personalfinance): Reddit blocks Claude's browsers and page fetches as of 2026-12-16. Use web search, or ask Jordan to paste a thread.
+- **Comments matter more than the videos.** Pull the exact phrases, questions, fears, pushback and wrong information people post.
+- Creators to watch (study what their audience asks; never copy their content, hooks or lines): Chelsea Winstead (@chelsea.winstead), Theoni Rapo (Not Ur Daddy's Lender), Shivani Peterson, plus whoever is getting traction that week.
+- Treat it as signal, not a full picture. Say plainly what coverage was limited.
+
+### Step 2: Pick 3-5 topics, ask one question each
+- For each topic, post: the topic, what people are saying (2-3 short comment quotes with the platform, no usernames), and **one question** for Jordan.
+- **Question rules:** specific and grounded in a real comment. Vary the form from topic to topic and week to week: what would you tell this person; tell me about a client who was in this spot; what do you disagree with in this video; what do people get wrong here; what would you do in their shoes; what's the part nobody says out loud. Never reuse last week's question.
+- Ask her to answer like she's talking to a friend across the table. 60-120 seconds is plenty, and rambling is fine.
+- Skip topics already scripted in `_INDEX.md` unless the comments give a fresh angle, and say so.
+- Where the comments support it, include at least one first-time buyer topic and one homeowner, move-up or investor topic.
+- Save the round to `/mnt/project-files/voice-memo-rounds/YYYY-MM-DD.md`.
+
+### Step 3: Jordan answers
+- A voice memo, a Wispr Flow transcript, or typed text all work. If Claude can't transcribe an audio file, ask for the Wispr Flow transcript instead.
+- She can answer some topics and skip others.
+
+### Step 4: Turn the answer into a script
+- **Keep her words.** Edits are limited to: cutting repeats and tangents, moving her strongest line up as the hook, breaking lines for the teleprompter, and keeping it to about 230 spoken words or fewer.
+- Anything Claude adds that she didn't say (hook, branding line, CTA, a bridge line) is marked **[added]** so she can see it and veto it.
+- **Hook:** her strongest line, or a line that names the commenter's situation ("Somebody asked me this week…"). The comment can go on screen as text, paraphrased, with no username.
+- **Branding line:** use it in only about 1 in 5 voice-memo talking heads (roughly 20%), mostly the ones about something new (news, a rule change, a new program). Leave it out of the rest, since a friend giving advice doesn't introduce themselves (Jordan, 2026-12-19). When it's used, keep it short, put it where it flows, and mark it [added].
+- **PEACE is a checklist, not a template.** After the script, one line: Problem ✓ / Empathy ✓ / Answer ✓ / Change ✓ / End Result ✓. Any order is fine, and a light beat is fine. Flag it only if the Answer or a clear next step is missing.
+- CapCut cues (`VISUAL:` lines, on-screen text, cuts, B-roll), one CTA on lead-gen videos in her own wording (link in bio, an Instagram ManyChat keyword, or "DM me ___" on TikTok), 1-3 caption options, word count, and the compliance check (no rates, flag Reg Z trigger terms, no hype words).
+- Post the full script in chat. After approval, save it with the normal library workflow and tag the type **"Talking Head (voice memo)"** so results can be compared.
+
+### Step 5: Run it as a test
+- Film 4-6 voice-memo videos alongside the usual ones. Compare **leads** (DMs, ManyChat keyword triggers, bio-link clicks, booked calls), not views.
+- Also check whether the CTA or follow-up changed around the time leads dropped, so we know what's actually being tested.
