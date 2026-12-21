@@ -9,6 +9,7 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 155 | Agents Are Suing Zillow. Here's Why It Matters to Buyers | Talking Head (News) | Scripted | 2026-12-21 | Discussion question | [open](2026-12-21-zillow-lawsuit-pick-your-lender.md) |
 | 154 | Elon Musk Just Put SpaceX Stock in My Kids' Accounts | Talking Head | Scripted | 2026-12-21 | Discussion question | [open](2026-12-21-spacex-shares-trump-accounts.md) |
 | 153 | The Bonus | Reenactment | Scripted | 2026-12-21 | None | [open](2026-12-21-the-bonus.md) |
 | 152 | Wait Until Spring | Reenactment | Scripted | 2026-12-21 | None | [open](2026-12-21-wait-until-spring.md) |
