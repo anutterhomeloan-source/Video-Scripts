@@ -9,6 +9,7 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 151 | VA Fee Increases Got Taken Out | Talking Head (news) | Scripted | 2026-12-21 | Save this | [open](2026-12-21-va-fee-increases-dropped.md) |
 | 150 | Builders Are Pulling Back | Talking Head (news) | Scripted | 2026-12-21 | Link in bio | [open](2026-12-21-builders-pulling-back.md) |
 | 149 | NAR Says 2027 Will Be Flat | Talking Head (news) | Scripted | 2026-12-21 | Discussion question | [open](2026-12-21-nar-2027-flat.md) |
 | 148 | I'd Buy in 2027 If… | Talking Head (voice memo) | Scripted | 2026-12-19 | Discussion question | [open](2026-12-19-id-buy-in-2027-if.md) |
