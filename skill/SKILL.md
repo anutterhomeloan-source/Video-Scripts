@@ -31,7 +31,9 @@ Generate 13 script ideas (not full scripts yet):
 - **Reenactments:** default to 2 parts. Part 1 must work as a standalone post and end on a cliffhanger (see Reenactment rules).
 - **Playbook angles:** before pitching, read `C:\Users\jnutter\Downloads\notion export\playbook\content-angles.md` (ideas distilled from Jordan's mastermind calls and coaches, e.g. Phil Jones's "put the elephant in the room" / honest "who should NOT buy" series). Work in 1–3 angles still marked `idea` where they fit the mix, tag them with their source, and update their status to `scripted`/`posted` once Jordan uses them.
 
-**Overrides:** "talking head only" / "reenactment only" / "b-roll only" / "5 ideas" / "15 ideas" / "CTA = comment" / "topic: ___"
+- **Prompt bank:** before pitching, read `_PROMPT-BANK.md` (see "Prompt Bank" below). Build 2–3 of the Talking Head POV/PSA ideas from prompts that haven't been used, within the normal mix, and tag each with its prompt number (e.g. "Prompt #61").
+
+**Overrides:** "prompt bank" / "use the prompts" (build every idea from the bank) / "talking head only" / "reenactment only" / "b-roll only" / "5 ideas" / "15 ideas" / "CTA = comment" / "topic: ___"
 
 B-Roll/Carousel ideas are not part of the default 13-idea mix — pitch them when Jordan asks for "b-roll," "carousel," or says she wants a lower-lift option, or mix a couple in when she says so.
 
@@ -242,6 +244,16 @@ Five hook-line archetypes (source: Shannon McKinstrie's breakdown of hooks that 
 - B-Roll/Carousel only — these are text-overlay hooks built for silent/low-VO content, not spoken lines for Talking Head.
 - Same no-cursing, clean-but-can-be-provocative rule as the other hook styles.
 - When generating ideas ("run scripts") or asked for b-roll/carousel content specifically, offer 2–3 of these archetypes rather than defaulting to the same one every time — same variety rule as the spoken hook styles above.
+
+---
+
+## Prompt Bank
+
+A private list of 100 fill-in-the-blank video prompts in nine categories, saved at `/mnt/project-files/Content-Studio-Upload/_PROMPT-BANK.md` (added 2026-12-27 at Jordan's request). Use it when pitching Talking Head or B-Roll/Carousel ideas, or when a topic needs a fresh way in.
+
+- Follow the "How to use it" rules at the top of that file: reword prompts in Jordan's voice, and ask Jordan for the real answer on personal ones.
+- When Jordan approves a script built from a prompt, write its script number in the bank's "Used" column.
+- The bank is another creator's list, so it is **never** pushed to the public GitHub repo. If the file isn't reachable, say so and carry on without it.
 
 ---
 
