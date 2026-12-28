@@ -1,6 +1,7 @@
 # Trump Accounts: The Fine Print (SpaceX Part 2)
 
 - **Type:** Talking Head (News follow-up, Stance-First, insight-stacking)
+- **Length:** about 270 spoken words (~1:45). Over the 90-second Facebook cap; TikTok/IG.
 - **Status:** Scripted
 - **Date approved:** 2026-12-28
 - **CTA:** Discussion question
@@ -19,14 +20,19 @@
 ---
 
 ## Hook
-My SpaceX video got over a thousand comments, and a lot of them were some version of "did you read the fine print?"
-So let's read it.
-VISUAL: Screenshot of a few real comments (hide usernames) / text overlay "The fine print"
+A lot of the comments on my SpaceX video weren't really about the money.
+They were about trust.
+People don't believe the government would give them something without a catch.
+VISUAL: A few of those comments (hide usernames)
 
 ## Empathy
-And I get it. When somebody says free money, I want to know the catch too.
+And honestly, that made me a little sad.
+But I understand it. When you've been burned before, free money feels like a trap.
+So I'm not going to tell you to just trust it. I'm going to show you what you're actually agreeing to.
 
 ## Answer (insight-stacking)
+The Treasury already opened the account using your child's Social Security number.
+Claiming it is you proving you're the parent, so you're the one in control of it.
 So first, claiming it.
 You verify who you are and accept the terms in the app, and Robinhood runs the brokerage side.
 VISUAL: Text overlay "Claim = verify ID + accept terms" / "Brokerage: Robinhood" / source "IRS"
@@ -46,16 +52,14 @@ VISUAL: Text overlay "SSI / Medicaid families: talk to a special needs planner f
 
 ## Stance + End Result
 So here's my take.
-The free money is free. I'd claim it.
-Whether you put your own money in on top of that is a separate decision, and that's where the fine print actually matters.
-And I'm a loan officer, not a financial advisor, so run that part by one.
+You don't have to trust anybody blindly. Read it, ask your questions, and then decide.
+For a lot of families, it was worth claiming.
 
 ## CTA (Discussion question)
-So tell me, was there something in the fine print that stopped you from claiming it?
-I want to know what's actually holding people back.
+So tell me, is it the money you don't trust, or who it's coming from?
 
 ---
 
 ## CAPTIONS
 
-**Caption 1 (chosen):** Over a thousand of you asked about the fine print on Trump Accounts, so here it is. Claiming means verifying your identity and accepting the account terms in the app, and Robinhood runs the brokerage side. The money is locked until the year your child turns 18, then it's treated a lot like an IRA, with penalty exceptions for things like college or a first home (up to $10,000). If your child gets SSI or Medicaid, talk to a special needs planner before you add your own money. What in the fine print stopped you from claiming it?
+**Caption 1 (chosen):** A lot of the comments on my SpaceX video weren't about the money. They were about trust. So instead of asking you to trust it, here's the fine print. Claiming means verifying you're the parent and accepting the terms in the app, and Robinhood runs the brokerage side. The money is locked until the year your child turns 18, then it's treated a lot like an IRA, with penalty exceptions for things like college or a first home (up to $10,000). If your child gets SSI or Medicaid, talk to a special needs planner before adding your own money. Is it the money you don't trust, or who it's coming from?
