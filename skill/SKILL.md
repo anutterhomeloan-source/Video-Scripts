@@ -23,7 +23,7 @@ Generate 13 script ideas (not full scripts yet):
   - **Best CTA** (link in bio / schedule a call / leave a comment / discussion question / save this) + suggested CTA line
   - **1–2 VISUAL moments** (Talking Head only)
   - **Video Caption** (1 sentence)
-- Branding line for Talking Head ideas only. Never for Reenactment/Skit.
+- Branding line in only about 1 in 5 Talking Heads (see Talking Head below). Never for Reenactment/Skit.
 - **Need spread (don't skip):** the 13 must not all be cautionary "avoid-this-mistake" angles. Deliberately include **at least one aspirational/Growth idea** (a client win / "you can do this" / "here's your path in"), **at least one strong-opinion take**, and where natural a **personal/Jordan-story angle**. Tag each idea with the main need it hits so the spread is visible. (See "Audience Psychology — The 6 Needs".)
 
 - **Reframe rule (from the Shivani Peterson breakdown):** at least 3 of the 9 Talking Heads (news or POV) must follow the **Stance-First Formula** (see that section): a scary-headline reframe with a stated stance. Every Talking Head idea includes a one-line **STANCE** (PSAs may keep it short).
@@ -55,10 +55,9 @@ When Jordan picks an idea number, ask 5–10 clarifying questions (including CTA
 - Giving examples and storytelling — something that happened to Jordan or a borrower
 - Shows the outcome and what was learned
 - More direct, narrative-driven
-- **Must include an intro/credibility line** — defaults to the branding line: "If you don't know who I am, my name is Jordan Nutter and I help mortgages make sense."
-  - **Exception:** voice-memo mode videos use the branding line in only about 20% of them (see "Voice-Memo Mode").
+- **Intro line in only about 1 in 5 talking heads (Jordan, 2026-12-28), mostly ones about something new (news, a rule change, a new program). Leave it out of the rest and go straight from the hook into the video.** This overrides any other line in this file that says to always include it. When it's used, the branding line is: "If you don't know who I am, my name is Jordan Nutter and I help mortgages make sense."
   - Intro can be slightly rephrased but must hit: name + what she does + the exact tagline "mortgages make sense"
-  - **Swap-in option:** when a topic-relevant credibility line genuinely fits — a specific stat, background, or expertise that ties directly to *this* video's angle, not just "who Jordan is" in general — use that instead of the generic tagline (e.g. "I've closed dozens of self-employed loans this year, so I know exactly where the pitfalls are" on a self-employed script). Same job — who she is, why to trust her — but it doubles as content instead of feeling pasted in. Don't force it; default to the standard branding line when nothing topic-specific fits.
+  - **Swap-in option:** when a topic-relevant credibility line genuinely fits — a specific stat, background, or expertise that ties directly to *this* video's angle, not just "who Jordan is" in general — use that instead of the generic tagline (e.g. "I've closed dozens of self-employed loans this year, so I know exactly where the pitfalls are" on a self-employed script). Same job — who she is, why to trust her — but it doubles as content instead of feeling pasted in. Don't force it.
 - **Must end with CAPTIONS** (see Captions section). No IMAGE OPTION block (Jordan dropped it 2026-12-06).
 - **Must include a CTA**
 - **Length for Facebook:** Facebook won't accept videos over 90 seconds, and Jordan earns money there. Keep talking heads to **about 230 spoken words or fewer** (90 seconds at her pace, with room for the words she adds on camera). If a script needs more, say so and offer a trimmed Facebook cut. Report the spoken word count with every talking head script.
@@ -83,13 +82,13 @@ When Jordan picks an idea number, ask 5–10 clarifying questions (including CTA
 ### Yap (Rapid-Fire Lead Magnet)
 - Talking Head variant — direct to camera, but skips the slow PEACE build. Rapid, staccato, list-driven: a fast string of specific mistakes/pain points delivered back-to-back, not one story arc.
 - Built around a **lead magnet** (checklist/PDF/short guide) that Jordan designs as a 1-page graphic — the video is the trailer for it, not the full answer.
-- **Must include an intro/credibility line**, same placement rule (and swap-in option) as standard Talking Head.
+- Intro/credibility line follows the same 1-in-5 rule, placement and swap-in option as standard Talking Head.
 - **Must end with CAPTIONS**, same as standard Talking Head.
 - **Always pairs with the "Comment [keyword] → DM lead magnet" CTA** (see Call to Action Options) — that's the whole point of the format.
 - **Workflow:**
   1. **Pick the pain point** — pull from what's already proven to convert (see high-performing-videos memory / Audience Psychology needs) rather than picking cold. The "responsible-sounding move that backfires" pattern is Jordan's strongest lane for this format.
   2. **Design the lead magnet** — a fast, concrete checklist that resolves the pain point (e.g., "7 things not to do between preapproval and closing"). Can reuse/consolidate pain points already covered across the library rather than inventing new ones.
-  3. **Write the yap** — hook, branding, then 4–6 rapid-fire pain points (one line each, specific and concrete — a number, a consequence, a "why"), then the comment-to-DM offer.
+  3. **Write the yap** — hook, then 4–6 rapid-fire pain points (one line each, specific and concrete — a number, a consequence, a "why"), then the comment-to-DM offer.
 - **Tone note:** still no cursing, still teleprompter-friendly short lines — "rapid" means short punchy sentences back to back, not a dense paragraph read fast.
 - **Pop-up cues (default for this format):** add a `POP-UP:` line after each rapid-fire beat, flagging an in-edit moment — this is what gives fast, list-driven talking-head content that produced, punchy feel instead of a flat read. Two flavors:
   - **Reaction meme/GIF** — a relatable reaction (shock, side-eye, cringe) dropped in at the punchline of a beat. Write it as a searchable description, not a specific file: `POP-UP: Reaction GIF — stunned/"wait what" reaction, on "their score drops 40 points"`.
@@ -189,7 +188,7 @@ Then roll into the normal **Answer → Change → End Result**, and **echo the p
 **Rules:**
 - Talking Heads only (POVs first, PSAs okay). **Never** on reenactments/skits — those open with character dialogue, not a thesis.
 - Jordan does **not** curse. The bait can be provocative but always clean.
-- The branding line still comes right after the hook, same as always.
+- When the branding line is used (about 1 in 5), it comes right after the hook.
 
 **Example (rates):** "Waiting for rates to drop is the smart, responsible move. …And it's the most expensive misconception in home buying right now. Because every time I watch someone wait for the perfect rate, I watch the house they loved get more expensive. I'm not talking about overpaying for something you can't afford — I'm talking about the home that was right there, now costing $30,000 more."
 
@@ -210,7 +209,7 @@ Then roll into the normal **Answer → Change → End Result**.
 **Rules:**
 - Talking Heads only (POVs are the best fit; works on Growth-angle news too). Not for reenactments/skits.
 - The core trick is reframing the "disadvantage" itself as the advantage — don't just validate and move on, actually flip what being "behind" means.
-- Branding line still comes right after the hook, same as always.
+- When the branding line is used (about 1 in 5), it comes right after the hook.
 
 **Example (older first-time buyers):** "Everyone who bought young feels like they got the head start. And if you're still renting at 35, that's not because you did something wrong — nobody handed you a manual for when to buy. You've been building your credit, watching your savings, being careful this whole time. That's not behind. That's exactly why my clients who wait longer close stronger — I had one who waited two extra years and walked in with a bigger down payment and a better rate than the people who rushed. You don't need perfect timing. You need your real number."
 
@@ -379,6 +378,7 @@ Caption 3:
 
 ## Tone & Style
 
+- **Friend, not advisor (Jordan, 2026-12-28, all talking heads):** write it like Jordan is talking to a friend across the table, not presenting as an expert. Plain asks ("please don't go buy the car"), real reactions, "if you were my friend, I'd..." No announcer openings, no "as a loan officer," no stacked lecture lists. Facts and compliance stay the same.
 - Lighter take on mortgages — not boring like a lot of real estate content
 - To the point — no fluff
 - Informative but engaging — educate without putting people to sleep

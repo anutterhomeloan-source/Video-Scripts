@@ -9,6 +9,9 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 162 | Bought a House in Georgia in 2026? Put This on Your January List | Talking Head (PSA) | Scripted | 2026-12-28 | Share (send this to a friend) | [open](2026-12-28-georgia-homestead-january-list.md) |
+| 161 | Big Investors Can't Buy Most Houses Starting January 7 | Talking Head (News) | Scripted | 2026-12-28 | Discussion question | [open](2026-12-28-big-investor-ban-january-7.md) |
+| 160 | Homebuying Ins and Outs for 2027 | Talking Head (POV) | Scripted | 2026-12-28 | Discussion question | [open](2026-12-28-homebuying-ins-and-outs-2027.md) |
 | 159 | Trump Accounts: The Fine Print (SpaceX Part 2) | Talking Head | Scripted | 2026-12-28 | Discussion question | [open](2026-12-28-spacex-part-2-fine-print.md) |
 | 158 | 5 Things I Refuse to Do When Buying a House | B-Roll / Carousel | Posted | 2026-12-23 | Save this | [open](2026-12-23-5-things-i-refuse-to-do.md) |
 | 157 | What to Ask a Builder for Right Now | Talking Head (news) | Scripted | 2026-12-28 | Discussion question | [open](2026-12-28-builder-incentives.md) |
