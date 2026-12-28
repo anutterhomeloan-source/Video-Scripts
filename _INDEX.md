@@ -9,6 +9,7 @@ Scan this table when you're ready to film, then open the script you want.
 
 | # | Title | Type | Status | Date Approved | CTA | File |
 |---|-------|------|--------|---------------|-----|------|
+| 158 | 5 Things I Refuse to Do When Buying a House | B-Roll / Carousel | Posted | 2026-12-23 | Save this | [open](2026-12-23-5-things-i-refuse-to-do.md) |
 | 157 | What to Ask a Builder for Right Now | Talking Head (news) | Scripted | 2026-12-28 | Discussion question | [open](2026-12-28-builder-incentives.md) |
 | 156 | The Quietly Ready | Talking Head (POV) | Scripted | 2026-12-22 | Share (send this to someone) | [open](2026-12-22-the-quietly-ready.md) |
 | 155 | Agents Are Suing Zillow. Here's Why It Matters to Buyers | Talking Head (News) | Scripted | 2026-12-21 | Discussion question | [open](2026-12-21-zillow-lawsuit-pick-your-lender.md) |
